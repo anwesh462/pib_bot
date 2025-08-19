@@ -1,0 +1,1 @@
+worker: python pib_index_bot.py
